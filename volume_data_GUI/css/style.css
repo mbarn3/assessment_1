@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f0f0f0;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 4px;
+    font-family: 'Courier New', Courier, monospace;
+    width: 100px;
+}
+
+button:hover {
+    background-color: darkgrey;
+    cursor:grab;
+}
+
+button:active {
+    cursor:grabbing
+}
